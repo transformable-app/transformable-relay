@@ -1,0 +1,9 @@
+node_modules/
+ios/Pods/
+ios/build/
+.build/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+ios/.xcode.env.local
+*.log
