@@ -218,6 +218,3 @@ They encode synthetic video and audio, decode output, and exercise playlists, HT
 They also cover audio format changes, invalid audio buffers, and capture gaps on quiet screens.
 
 Automated tests do not establish TV compatibility, app audio availability, extension memory use, or screen-to-TV delay.
-Run the [hardware test procedure](docs/hardware-test.md) for physical device validation.
-The test requires ten continuous minutes across multiple apps, audible app audio, and a recorded delay limit.
-Save observations outside the app. Relay does not show diagnostic counters or test reports.
