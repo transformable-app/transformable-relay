@@ -577,7 +577,7 @@
 					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
 				PODFILE_DIR = "$(SRCROOT)";
-				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/.pnpm/react-native@0.88.1_@babel+core@7.29.13_@react-native-community+cli@20.2.0_typescript@6_6235a539ce2fd7349bf350f434243a74/node_modules/react-native";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/.pnpm/react-native@0.88.1_@babel+core@7.29.16_@react-native-community+cli@20.2.0_typescript@6_c16fa2a921399b37d7e1d167931aceeb/node_modules/react-native";
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
 				USE_HERMES = true;
@@ -651,7 +651,7 @@
 					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
 				PODFILE_DIR = "$(SRCROOT)";
-				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/.pnpm/react-native@0.88.1_@babel+core@7.29.13_@react-native-community+cli@20.2.0_typescript@6_6235a539ce2fd7349bf350f434243a74/node_modules/react-native";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/.pnpm/react-native@0.88.1_@babel+core@7.29.16_@react-native-community+cli@20.2.0_typescript@6_c16fa2a921399b37d7e1d167931aceeb/node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;
 				VALIDATE_PRODUCT = YES;
