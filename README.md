@@ -6,6 +6,8 @@ Built with React Native, React, TypeScript, Swift, ReplayKit, and the Google Cas
 
 Use [transformable.app](https://transformable.app) to start your own self hosted cloud.
 
+<img src="assets/screenshots/transformable-relay.png" alt="Relay on iPhone showing TV connection and screen sharing instructions" width="360" />
+
 ## Features
 
 The app includes:
