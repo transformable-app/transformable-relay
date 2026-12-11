@@ -2,6 +2,8 @@
 
 iOS screen-sharing app that sends an iPhone screen and available app audio to a Google Cast TV over local Wi-Fi.
 
+[![Try the iOS Beta](https://img.shields.io/badge/Try%20the%20iOS%20Beta-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://testflight.apple.com/join/ZqbScjpR)
+
 Built with React Native, React, TypeScript, Swift, ReplayKit, and the Google Cast SDK.
 
 Use [transformable.app](https://transformable.app) to start your own self hosted cloud.
